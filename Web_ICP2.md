@@ -4,13 +4,42 @@
 
 # HTML Task
 
-1.Create an HTML document named "index.html".
-2.The page should contain 
+1. Create an HTML document named "index.html"
+![index](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Skeleton.PNG)
+
+1. The page should contain 
 * paragraphs
 * Headings
 * unordered list
+![Div1](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Div1.PNG)
+
+![Out1](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Out1.PNG)
 * ordered list
+![Div2](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Div2.PNG)
+
+![Out2](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Out2.PNG)
+
 * at least two div & span elements
 * at least four block and inline elements
+![elements](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Skeleton.PNG)
+
 * images at appropriate locations in the HTML file and should be clickable i.e. when you click the image, it should redirect you to the location of the imagein a new tab
+![Div3](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Div3.PNG)
+
+![Out3](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Out3.PNG)
+
 * any relevant video/YouTube video. The video should have controls like play, pause, etc.
+![Div4](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Div4.PNG)
+
+![Out4](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Out4.PNG)
+
+# CSS Task
+
+3.Create a 'cube shaped color grid' as shown in the Image II using HTML <div>, <span> elements and CSS elements
+* Each color grid should be 70 × 70
+* The cube should be center aligned
+* No mandatory of colors (you can choose colors of your like)
+
+![Grid](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Grid.PNG)
+![GridCss](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/GridCss.PNG)
+![GridOut](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/GridOut.PNG)
