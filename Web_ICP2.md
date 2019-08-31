@@ -42,4 +42,4 @@
 
 ![Grid](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Grid.PNG)
 ![GridCss](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/GridCss.PNG)
-![GridOut](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/GridOut.PNG)
+![GridOut](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Grid_Out.PNG)
