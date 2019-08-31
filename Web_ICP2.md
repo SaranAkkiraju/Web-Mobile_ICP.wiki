@@ -34,6 +34,12 @@
 ![Out4](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Out4.PNG)
 
 # CSS Task
+1.Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm
+2.Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google as shown in the ImageI
+
+![Bell](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Image_Bell.PNG)
+![Search](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Previousearch.PNG)
+![BellOut](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP2/Documentation/Image_Bell_Out.PNG)
 
 3.Create a 'cube shaped color grid' as shown in the Image II using HTML <div>, <span> elements and CSS elements
 * Each color grid should be 70 × 70
