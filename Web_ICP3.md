@@ -13,8 +13,6 @@ This assignment covers the basics of Bootstrap especially the Grid Layout in Boo
 
 ![C5](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP3/Documentation/Code5.JPG)
 
-![C6](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP3/Documentation/Code6.JPG)
-
 ![O1](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP3/Documentation/Out1.JPG)
 
 ![O2](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP3/Documentation/Out2.JPG)
@@ -24,6 +22,7 @@ This assignment covers the basics of Bootstrap especially the Grid Layout in Boo
 2. **RWD Task**
 * Enter your name in h1 and designation in h3
 ![C6](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP3/Documentation/code6.JPG)
+
 * Replace all the placeholder images with suitable images of the same size reflecting you and your projects.Feel free to use the sample images provided
 * Replace the content of headings App1,App2,App3,App4 with suitable headings of your projects & provide their github links in the corresponding links
 ![C7](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP3/Documentation/Code7.JPG)
