@@ -1,8 +1,9 @@
 Objectives: object-oriented JavaScript along with jQuery. Accessing APIs using jQuery
 
-Hover Image:Look at theImage IandImage IIfor reference. When user mouse hovers on the image, it should change the background of the empty frame with relevant image and text. For example, when hovered on the first image inImage I, it should change the contents (both background-image and text) of the empty frame as shown inImage II.
+**Hover Image**
+Look at the Image I and Image II for reference. When user mouse hovers on the image, it should change the background of the empty frame with relevant image and text. For example, when hovered on the first image in Image I, it should change the contents (both background-image and text) of the empty frame as shown in Image II
 
-**Code Responsible for showing the image when hover **
+**Code Responsible for showing the image when hover**
 ![Update](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP4/Documentation/Code1.JPG)
 
 **Code Responsible for showing the image when we remove hovering**
@@ -28,4 +29,4 @@ Create an app which makes the call to the GitHubAPI (https://api.github.com/) an
 ![C5](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP4/Documentation/Code5.JPG)
 
 **Output:**
-![Out1](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP4/Documentation/Out3.png)
+![Out3](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP4/Documentation/Out3.JPG)
