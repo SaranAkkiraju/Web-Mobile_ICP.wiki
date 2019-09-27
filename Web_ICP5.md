@@ -31,8 +31,9 @@ Do addition, subtraction, multiplication, and division
 Take 2 operands and perform above-mentioned operations on it
 
 ## Calculator - Output
-![https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/cal1.PNG](C1)
 
-![https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/cal1.PNG](C2)
+![c1](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/cal1.PNG)
 
-![https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/cal1.PNG](C3)
+![c2](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/cal2.PNG)
+
+![c3](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/cal3.PNG)
