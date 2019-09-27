@@ -12,16 +12,16 @@
 * Edit todos
 
 ## Output : To-do application
-
+![T1](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/Todo1.PNG)
 
 * Ability to add new todos
-
+![T2](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/Todo2.PNG)
 
 * Delete one todo
-
+![T3](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/Todo3.PNG)
 
 * Delete all todos
-
+![T4](https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/Todo4.PNG)
 
 ## Calculator
 * Develop a basic calculator application using Angular
@@ -30,4 +30,9 @@
 Do addition, subtraction, multiplication, and division
 Take 2 operands and perform above-mentioned operations on it
 
-## Calculator
+## Calculator - Output
+![https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/cal1.PNG](C1)
+
+![https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/cal1.PNG](C2)
+
+![https://github.com/SaranAkkiraju/Web-Mobile_ICP/blob/master/ICP5/Documentation/cal1.PNG](C3)
